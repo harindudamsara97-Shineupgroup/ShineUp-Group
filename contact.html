@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | ShineUp Group Automart</title>
+    <meta name="description"
+        content="Get in touch with ShineUp Group Automart in Melbourne. Import your JDM car today.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#0f172a',
+                            purple: '#8b5cf6',
+                            cyan: '#06b6d4',
+                            accent: '#f43f5e'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-brand-dark text-slate-200 antialiased selection:bg-brand-purple selection:text-white">
+
+    <!-- Navigation (Consistent) -->
+    <nav class="fixed w-full z-50 glass-panel border-b border-white/5 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0 cursor-pointer group">
+                    <a href="index.html" class="flex items-center gap-2">
+                        <div
+                            class="w-10 h-10 bg-gradient-to-br from-brand-purple to-brand-cyan rounded-lg flex items-center justify-center shadow-lg shadow-brand-purple/20">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-white" fill="none"
+                                viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M13 10V3L4 14h7v7l9-11h-7z" />
+                            </svg>
+                        </div>
+                        <span
+                            class="font-bold text-2xl tracking-tight text-white group-hover:text-brand-cyan transition-colors">ShineUp<span
+                                class="text-brand-purple">Group</span></span>
+                    </a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html"
+                            class="text-slate-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors hover:bg-white/5">Home</a>
+                        <a href="inventory.html"
+                            class="text-slate-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors hover:bg-white/5">Inventory</a>
+                        <a href="about.html"
+                            class="text-slate-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors hover:bg-white/5">About
+                            Us</a>
+                        <a href="contact.html"
+                            class="bg-brand-purple hover:bg-brand-purple/90 text-white px-5 py-2 rounded-full text-sm font-semibold shadow-lg shadow-brand-purple/30 transition-all hover:-translate-y-0.5 transform">Contact
+                            Now</a>
+                    </div>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="-mr-2 flex md:hidden">
+                    <button type="button"
+                        class="inline-flex items-center justify-center p-2 rounded-md text-slate-400 hover:text-white hover:bg-white/10 focus:outline-none"
+                        aria-controls="mobile-menu" aria-expanded="false" id="mobile-menu-btn">
+                        <span class="sr-only">Open main menu</span>
+                        <svg class="block h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu Panel -->
+        <div class="md:hidden hidden glass-panel border-t border-white/10" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="index.html"
+                    class="text-slate-300 hover:text-white hover:bg-white/10 block px-3 py-2 rounded-md text-base font-medium">Home</a>
+                <a href="inventory.html"
+                    class="text-slate-300 hover:text-white hover:bg-white/5 block px-3 py-2 rounded-md text-base font-medium">Inventory</a>
+                <a href="about.html"
+                    class="text-slate-300 hover:text-white hover:bg-white/10 block px-3 py-2 rounded-md text-base font-medium">About
+                    Us</a>
+                <a href="contact.html" class="text-brand-cyan font-bold block px-3 py-2 rounded-md text-base">Contact
+                    Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header
+        class="pt-32 pb-16 bg-gradient-to-b from-brand-dark/50 to-brand-dark border-b border-white/5 relative overflow-hidden">
+        <div
+            class="absolute inset-0 bg-brand-accent/5 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-brand-accent/20 via-brand-dark to-brand-dark -z-10">
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold text-white mb-6">Talk to the <span
+                    class="text-brand-purple">Team</span></h1>
+            <p class="text-lg text-slate-400 max-w-3xl mx-auto">Ready to start your import journey? Or just have a
+                question about compliance? We're here to help.</p>
+        </div>
+    </header>
+
+    <!-- Content -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+        <div class="grid lg:grid-cols-2 gap-16">
+
+            <!-- Contact Info -->
+            <div class="space-y-12">
+                <div>
+                    <h2 class="text-2xl font-bold text-white mb-6">Visit Our Showroom</h2>
+                    <p class="text-slate-400 mb-8 leading-relaxed">We are located in the heart of Melbourne's Docklands
+                        district. Come by for a coffee and chat about cars.</p>
+
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-lg bg-white/5 flex items-center justify-center flex-shrink-0">
+                                <svg class="w-6 h-6 text-brand-purple" fill="none" stroke="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z">
+                                    </path>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-white font-semibold">Address</h3>
+                                <p class="text-slate-400">123 Import Drive, Docklands<br>Melbourne VIC 3008</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-lg bg-white/5 flex items-center justify-center flex-shrink-0">
+                                <svg class="w-6 h-6 text-brand-cyan" fill="none" stroke="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z">
+                                    </path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-white font-semibold">Phone</h3>
+                                <p class="text-slate-400">(03) 9123 4567</p>
+                                <p class="text-slate-500 text-sm">Mon-Fri: 9am - 6pm</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-lg bg-white/5 flex items-center justify-center flex-shrink-0">
+                                <svg class="w-6 h-6 text-brand-accent" fill="none" stroke="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+                                    </path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-white font-semibold">Email</h3>
+                                <p class="text-slate-400">sales@shineupauto.com.au</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Map Placeholder -->
+                <div class="w-full h-64 bg-slate-800 rounded-2xl overflow-hidden border border-white/10 relative group">
+                    <img src="https://images.unsplash.com/photo-1526778548025-a8bd8dc0ba27?q=80&w=2070&auto=format&fit=crop"
+                        class="w-full h-full object-cover opacity-50 group-hover:opacity-60 transition-opacity"
+                        alt="Map">
+                    <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+                        <span
+                            class="bg-black/70 text-white px-4 py-2 rounded-lg backdrop-blur-sm border border-white/10">Interactive
+                            Map Loading...</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Form -->
+            <div
+                class="bg-white/5 p-8 md:p-10 rounded-3xl border border-white/10 backdrop-blur-xl shadow-2xl relative overflow-hidden">
+                <div
+                    class="absolute top-0 right-0 -mt-20 -mr-20 w-80 h-80 bg-brand-purple rounded-full mix-blend-multiply filter blur-3xl opacity-10 animate-blob">
+                </div>
+
+                <h2 class="text-2xl font-bold text-white mb-6 relative z-10">Send us a Message</h2>
+
+                <form class="space-y-6 relative z-10">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="space-y-2">
+                            <label class="text-sm font-medium text-slate-300">First Name</label>
+                            <input type="text"
+                                class="w-full bg-black/20 border border-white/10 rounded-lg px-4 py-3 text-white focus:border-brand-purple focus:ring-1 focus:ring-brand-purple outline-none transition-all placeholder-slate-600"
+                                placeholder="John">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-sm font-medium text-slate-300">Last Name</label>
+                            <input type="text"
+                                class="w-full bg-black/20 border border-white/10 rounded-lg px-4 py-3 text-white focus:border-brand-purple focus:ring-1 focus:ring-brand-purple outline-none transition-all placeholder-slate-600"
+                                placeholder="Doe">
+                        </div>
+                    </div>
+
+                    <div class="space-y-2">
+                        <label class="text-sm font-medium text-slate-300">Email Address</label>
+                        <input type="email"
+                            class="w-full bg-black/20 border border-white/10 rounded-lg px-4 py-3 text-white focus:border-brand-purple focus:ring-1 focus:ring-brand-purple outline-none transition-all placeholder-slate-600"
+                            placeholder="john@example.com">
+                    </div>
+
+                    <div class="space-y-2">
+                        <label class="text-sm font-medium text-slate-300">Subject</label>
+                        <select
+                            class="w-full bg-black/20 border border-white/10 rounded-lg px-4 py-3 text-white focus:border-brand-purple focus:ring-1 focus:ring-brand-purple outline-none transition-all">
+                            <option class="bg-slate-900">General Inquiry</option>
+                            <option class="bg-slate-900">Import Request</option>
+                            <option class="bg-slate-900">Compliance Question</option>
+                            <option class="bg-slate-900">Test Drive</option>
+                        </select>
+                    </div>
+
+                    <div class="space-y-2">
+                        <label class="text-sm font-medium text-slate-300">Message</label>
+                        <textarea rows="4"
+                            class="w-full bg-black/20 border border-white/10 rounded-lg px-4 py-3 text-white focus:border-brand-purple focus:ring-1 focus:ring-brand-purple outline-none transition-all placeholder-slate-600"
+                            placeholder="Tell us about your dream car..."></textarea>
+                    </div>
+
+                    <button type="button"
+                        class="w-full bg-gradient-to-r from-brand-purple to-brand-cyan text-white font-bold py-4 rounded-xl shadow-lg shadow-brand-purple/20 hover:shadow-brand-purple/40 hover:-translate-y-1 transition-all transform">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer (Consistent) -->
+    <footer class="bg-black border-t border-white/10 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-2">
+                    <a href="index.html" class="text-2xl font-bold text-white mb-4 block">ShineUp<span
+                            class="text-brand-purple">Group</span></a>
+                    <p class="text-slate-400 max-w-sm">Bring your dream JDM vehicle to Melbourne with confidence. Fully
+                        compliant, serviced, and ready to hit the road.</p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-6 uppercase text-sm tracking-wider">Navigation</h4>
+                    <ul class="space-y-4 text-slate-400">
+                        <li><a href="index.html" class="hover:text-brand-cyan transition-colors">Home</a></li>
+                        <li><a href="inventory.html" class="hover:text-brand-cyan transition-colors">Inventory</a></li>
+                        <li><a href="about.html" class="hover:text-brand-cyan transition-colors">About Us</a></li>
+                        <li><a href="contact.html" class="hover:text-brand-cyan transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-6 uppercase text-sm tracking-wider">Contact</h4>
+                    <ul class="space-y-4 text-slate-400">
+                        <li class="flex items-start gap-3">
+                            <svg class="w-5 h-5 text-brand-purple flex-shrink-0" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z">
+                                </path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                            </svg>
+                            <span>123 Import Drive, Docklands<br>Melbourne VIC 3008</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div
+                class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-slate-500">
+                <p>&copy; 2024 ShineUp Group Automart. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
